@@ -1,6 +1,8 @@
 # Reminq サポートページ
 
-このリポジトリは、iOS・iPadOS・macOS の標準リマインダーをカンバンボードで管理するタスク管理アプリ「Reminq」のサポート用です。サポートサイト（[tichise.github.io/reminq-support](https://tichise.github.io/reminq-support/)）のソースもここで管理しています。
+このリポジトリは、iOS・iPadOS・macOS の標準リマインダーをカンバンボードで管理するタスク管理アプリ「Reminq」のサポート用です。サポートサイトは [apps.omicro.tokyo/reminq](https://apps.omicro.tokyo/reminq/) にあります。
+
+ここに残しているのは、前の URL から新しいページへ移るだけのページと、Issues です。公開中の版のアプリとストアが前の URL を使っているので、消さないでください。
 
 ## アプリの特徴
 
@@ -22,7 +24,7 @@
 
 ## プライバシー
 
-データはすべて端末内のリマインダーに保存され、外部サーバーへの送信はありません（AI 機能利用時を除く）。詳細は [プライバシーポリシー](https://tichise.github.io/reminq-support/privacy-policy.html) をご覧ください。
+データはすべて端末内のリマインダーに保存され、外部サーバーへの送信はありません（AI 機能利用時を除く）。詳細は [プライバシーポリシー](https://apps.omicro.tokyo/reminq/privacy/) をご覧ください。
 
 ## バグ報告
 
